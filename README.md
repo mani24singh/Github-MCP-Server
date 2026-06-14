@@ -47,7 +47,7 @@ Provides a GitHub user's profile as an MCP Resource, allowing MCP clients such a
 Clone the repository:
 
 ```bash
-git clone https://github.com/<your-username>/Github-MCP-Server.git
+git clone https://github.com/mani24singh/Github-MCP-Server.git
 cd Github-MCP-Server
 ```
 
